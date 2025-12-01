@@ -39,7 +39,8 @@ if (i >= 0 && i < a.Length)
 📷 Screenshot (Optional)
 📌 
 
-![Uploading RemoveCharacter.gif…]()
+![RemoveCharacter](https://github.com/user-attachments/assets/68dac075-1008-4ba5-b347-8a41f8826295)
+
 
 
 🛠 Technologies Used
