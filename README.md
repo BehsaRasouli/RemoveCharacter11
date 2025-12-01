@@ -37,7 +37,9 @@ if (i >= 0 && i < a.Length)
 }
 
 📷 Screenshot (Optional)
-📌 ![Uploading RemoveCharacter.gif…]()
+📌 
+
+![Uploading RemoveCharacter.gif…]()
 
 
 🛠 Technologies Used
